@@ -1,6 +1,6 @@
 # MeshCore Repeater mit WLAN – SaarMesh-Build
 
-Fork von [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) auf Basis von **repeater-v1.18.0**.
+Fork von [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) auf Basis von **repeater-v1.19.0**.
 Branch `saarmesh-wifi`, Build-Ziel **`heltec_v4_repeater_wifi`**.
 
 Der Repeater funkt ganz normal im Mesh. Zusätzlich kann er:
